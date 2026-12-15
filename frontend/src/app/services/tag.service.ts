@@ -10,7 +10,7 @@ import { Tag } from '../models/contact';
 export class TagService {
 
   private apiUrl =
-    'https://localhost:7090/api/Tags';
+    'http://localhost:8080/api/Tags';
 
   constructor(
     private http: HttpClient

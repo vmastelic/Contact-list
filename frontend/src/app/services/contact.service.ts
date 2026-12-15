@@ -18,7 +18,7 @@ import {
 export class ContactService {
 
   private apiUrl =
-    'https://localhost:7090/api/Contacts';
+    'http://localhost:8080/api/Contacts';
 
   constructor(
     private http: HttpClient

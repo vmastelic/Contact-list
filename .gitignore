@@ -55,3 +55,11 @@ Thumbs.db
 *.suo
 bin/
 obj/
+
+# Environment & secrets
+.env
+*.local
+
+# Angular cache
+.angular/
+
