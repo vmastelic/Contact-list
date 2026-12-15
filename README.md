@@ -4,6 +4,19 @@ A full-stack contact management application built as a qualification project for
 
 The application allows a single user to manage contacts, phone numbers, email addresses and tags through a REST API and an Angular single-page application.
 
+## Run locally
+
+1. clone and cd into project folder
+   ```bash
+   git clone [https://github.com/](https://github.com/)<TVOJ_USERNAME>/Contact-list.git
+   cd Contact-list
+   
+2. build docker
+   cp .env.example .env
+  docker compose up -d --build
+
+app should be on: http://localhost:4200
+
 ## Features
 
 ### Contact Management
