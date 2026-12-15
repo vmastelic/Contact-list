@@ -6,14 +6,13 @@ The application allows a single user to manage contacts, phone numbers, email ad
 
 ## Run locally
 
-1. clone and cd into project folder
+1. clone and run project 
    ```bash
    git clone [https://github.com/](https://github.com/)<TVOJ_USERNAME>/Contact-list.git
    cd Contact-list
-   
-2. build docker
    cp .env.example .env
-  docker compose up -d --build
+   docker compose up -d --build
+   
 
 app should be on: http://localhost:4200
 
