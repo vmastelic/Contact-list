@@ -1,14 +1,12 @@
 # Contact List
 
-A full-stack contact management application built as a qualification project for a developer internship.
-
 The application allows a single user to manage contacts, phone numbers, email addresses and tags through a REST API and an Angular single-page application.
 
 ## Run locally
 
 1. clone and run project 
    ```bash
-   git clone [https://github.com/](https://github.com/)<TVOJ_USERNAME>/Contact-list.git
+   git clone [https://github.com/](https://github.com/)<vmastelic>/Contact-list.git
    cd Contact-list
    cp .env.example .env
    docker compose up -d --build
